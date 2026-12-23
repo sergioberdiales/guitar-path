@@ -1,0 +1,9 @@
+       <svg class="timber" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+         <filter id="gp-timber" width="100%" height="100%" x="0%" y="0%">
+           <feTurbulence type="fractalNoise" baseFrequency=".009 .4" numOctaves="3" seed="12"/>
+           <feColorMatrix type="matrix" values=".65 0 0 0 0 .45 0 0 0 0 .2 0 0 0 0 1.5 0 0 0 -.3"/>
+         </filter>
+        </defs>
+        <rect width="100%" height="100%" filter="url(#gp-timber)"/>
+       </svg>

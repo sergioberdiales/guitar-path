@@ -4,6 +4,7 @@
   "title": "Del acorde conocido a 1–3–5",
   "number": 1,
   "estimatedDuration": "25–30 min",
+  "cover": {"accent": "1–3–5", "description": "Escucha qué cambia al mover la tercera y encuentra las notas de un acorde de G."},
   "objective": "Empezar a relacionar formas de acordes ya conocidas con las funciones 1, 3 y 5, y distinguir físicamente y auditivamente tercera mayor y tercera menor.",
   "introduction": {
     "title": "Ya conoces las formas. Vamos a escuchar qué hay dentro.",
@@ -41,6 +42,10 @@
   "exercises": [
     {
       "id": "listen-major-minor",
+      "stand": {
+        "prompt": "Alterna entre las dos tríadas. Escucha qué ocurre al pasar de B a B♭.",
+        "sounds": [[55, 59, 62], [55, 58, 62]]
+      },
       "title": "Escuchar mayor y menor",
       "approximateDuration": "5 min",
       "explanation": "Con G como centro tonal, escucha lo que cambia al mover una sola nota.",
@@ -62,6 +67,9 @@
     },
     {
       "id": "unpack-known-chord",
+      "stand": {
+        "prompt": "Arpegia dos formas de G y nombra la función de cada nota."
+      },
       "title": "Diseccionar un acorde conocido",
       "approximateDuration": "7 min",
       "explanation": "Mira una forma de G mayor que ya conoces como un conjunto de funciones: 1, 3 y 5.",
@@ -85,6 +93,9 @@
     },
     {
       "id": "map-g",
+      "stand": {
+        "prompt": "Entre los trastes 0 y 12, encuentra varios G, después B y después D."
+      },
       "title": "El mapa de G",
       "approximateDuration": "5 min",
       "explanation": "Explora entre los trastes 0 y 12. El objetivo es conectar nota, posición y función dentro del acorde.",
@@ -103,6 +114,9 @@
     },
     {
       "id": "build-d-triads",
+      "stand": {
+        "prompt": "Intenta formar cada tríada antes de abrir la respuesta."
+      },
       "title": "Construir D mayor y D menor",
       "approximateDuration": "5 min",
       "explanation": "Lleva la misma idea a una nueva fundamental. Intenta resolver cada pregunta antes de abrir la solución.",
@@ -129,6 +143,10 @@
     },
     {
       "id": "play-music",
+      "stand": {
+        "prompt": "Mantén el pulso. En la primera vuelta, localiza las fundamentales. En la segunda, busca alguna tercera.",
+        "loop": {"chords": ["G", "C", "Em", "D"], "rounds": 2, "bars": 1, "beats": ["Toca el acorde", "Deja sonar", "Sigue contando", "Prepara el cambio"]}
+      },
       "title": "Aplicarlo a música",
       "approximateDuration": "5–8 min",
       "explanation": "Ahora, deja que las ideas acompañen a la música. Mantén el ritmo con las formas que te resulten naturales.",

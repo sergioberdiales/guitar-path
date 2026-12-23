@@ -1,0 +1,108 @@
+ <svg class="gp-assetset" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="gp-plectrum" viewBox="0 0 38 40">
+   <path fill="currentColor" d="M19 1.1C28.8 1.1 36.1 4.6 36.1 11.6c0 8-7.6 21.3-13.6 25.8a5.8 5.8 0 0 1-7 0C9.5 32.9 1.9 19.6 1.9 11.6 1.9 4.6 9.2 1.1 19 1.1Z"/>
+   <path d="M10 19.3 14.8 8m.1 17.8L22.4 8m-1 18 6.4-15.3" stroke="var(--gp-off)" stroke-width="2.15" stroke-linecap="round"/>
+   <circle cx="18.55" cy="17" r="3.25" fill="#f3bd64" stroke="currentColor" stroke-width="1.25"/>
+  </symbol>
+  <symbol id="gp-cover3" viewBox="0 0 72 72">
+    <rect width="72" height="72" fill="#bc5f3c"/>
+    <circle cx="51" cy="28" r="27" fill="#dc8450"/>
+    <path d="M-5 72 30-7M6 80 46-9M20 86 59-4M35 88 74-1M50 92 88 5" stroke="#f8dfa9" opacity=".8" fill="none" stroke-width="1.25"/>
+    <path d="M-4 23 72 55M-4 38 73 70M0 10 76 41M9 0 83 30" stroke="#693b2d" fill="none" stroke-width="1.2"/>
+    <circle cx="22" cy="27" r="7" fill="#fee2a4"/><circle cx="29" cy="46" r="7" fill="#152e29"/><circle cx="47" cy="37" r="7" fill="#fee2a4"/>
+  </symbol>
+  <symbol id="gp-cover4" viewBox="0 0 72 72">
+   <rect width="72" height="72" fill="#103b32"/><circle cx="42" cy="34" r="29" fill="#215145"/>
+   <path d="M-3 40 Q31 4 78 21M-3 46Q31 10 78 27M-3 52Q31 16 78 33M-3 58Q31 22 78 39" stroke="#c6d1b3" opacity=".5" fill="none"/>
+   <use href="#gp-electric" transform="translate(40 28) rotate(34) scale(.189)"/>
+  </symbol>
+<defs>
+   <radialGradient id="gp-flame" cx=".49" cy=".54" r=".56" gradientTransform="translate(0 .08) scale(1 .87)">
+    <stop stop-color="#ffe2a0"/><stop offset=".37" stop-color="#f8bd57"/><stop offset=".67" stop-color="#e99438"/><stop offset=".88" stop-color="#bb5427"/><stop offset="1" stop-color="#883921"/>
+   </radialGradient>
+   <linearGradient id="gp-wood" x2="1" y2=".1">
+    <stop stop-color="#271f1c"/><stop offset=".24" stop-color="#482821"/><stop offset=".5" stop-color="#35201c"/><stop offset=".8" stop-color="#45271e"/><stop offset="1" stop-color="#171916"/>
+   </linearGradient>
+   <linearGradient id="gp-chrome" x2=".18" y2="1">
+    <stop stop-color="#fffdd5"/><stop offset=".23" stop-color="#e7d4a0"/><stop offset=".27" stop-color="#a88e6b"/><stop offset=".5" stop-color="#ceb688"/><stop offset=".53" stop-color="#655846"/><stop offset=".67" stop-color="#fce4b5"/><stop offset="1" stop-color="#b39a69"/>
+   </linearGradient>
+   <radialGradient id="gp-knob" cx=".42" cy=".37" r=".58">
+    <stop stop-color="#f5c55e"/><stop offset=".49" stop-color="#eca837"/><stop offset=".52" stop-color="#ae541f"/><stop offset=".72" stop-color="#783118"/><stop offset=".77" stop-color="#db8e35"/><stop offset="1" stop-color="#5a2916"/>
+   </radialGradient>
+   <path id="gp-body" d="M-21 -10C-56 -28 -110 -16 -120 39C-126 73 -104 89 -105 111C-106 137 -142 145 -148 192C-158 268 -87 303 -6 304C73 305 154 272 150 194C148 150 105 130 106 103C106 82 130 55 113 8C103 -17 104 3 81 18C58 32 21 29 21 2L21 -10Z"/>
+   <clipPath id="gp-body-mask"><use href="#gp-body"/></clipPath>
+   <pattern id="gp-maple" patternUnits="userSpaceOnUse" width="330" height="31">
+    <path d="M-3 7Q28 8 46 5T107 7T172 4T239 7T340 8M-5 25C23 22 42 29 71 26S105 24 118 25S171 22 190 26Q230 32 285 25T333 27" stroke="#883519" stroke-width="1.5" opacity=".24" fill="none"/>
+    <path d="M-6 10C34 13 40 4 87 9S134 10 155 7S188 13 218 11S285 7 336 10M-5 20C47 17 58 26 83 21S140 18 174 20S212 24 253 21S328 22 350 17" stroke="#fef3c6" stroke-width="3.3" opacity=".2" fill="none"/>
+    <path d="M-3 14Q28 14 46 11T107 13T172 10T239 13T340 14" stroke="#782516" opacity=".26" fill="none"/>
+   </pattern>
+   <g id="gp-screw"><circle r="2.3" fill="#665744"/><circle r="1.6" fill="#eed8ac"/><path d="M-1 1 1-1" stroke="#514030" stroke-width=".92"/></g>
+   <g id="gp-six"><use href="#gp-screw" x="-20"/><use href="#gp-screw" x="-12"/><use href="#gp-screw" x="-4"/><use href="#gp-screw" x="4"/><use href="#gp-screw" x="12"/><use href="#gp-screw" x="20"/></g>
+   <g id="gp-pickup">
+    <rect x="-45" y="-22" width="94" height="51" rx="4" fill="#753719" opacity=".6"/>
+    <rect x="-46" y="-24" width="92" height="49" rx="4" fill="#f3d9a0" stroke="#662b16" stroke-width="1"/>
+    <rect x="-41" y="-20" width="82" height="40" rx="5" fill="#ceb681"/>
+    <rect x="-35.5" y="-19" width="71" height="38" rx="4" fill="url(#gp-chrome)" stroke="#443824" stroke-width="1.25"/>
+    <rect x="-33.3" y="-16" width="66.6" height="16" rx="5" fill="#242b25"/>
+    <rect x="-33.3" width="66.6" height="16" rx="5" fill="#353b31"/>
+    <use href="#gp-six" y="-8"/><use href="#gp-six" y="8"/>
+    <use href="#gp-screw" x="-40"/><use href="#gp-screw" x="40"/>
+    <use href="#gp-screw" x="-41" y="19"/><use href="#gp-screw" x="-41" y="-19"/>
+    <use href="#gp-screw" x="41" y="19"/><use href="#gp-screw" x="41" y="-19"/>
+   </g>
+   <g id="gp-dial"><circle r="14" cy="3" cx="3" fill="#522a17" opacity=".6"/><circle r="13.8" fill="url(#gp-knob)" stroke="#793913"/><circle r="10.6" stroke="#ffdda0" stroke-width="2.1" stroke-dasharray=".9 3.25" fill="none"/><circle r="6.8" fill="#fcc95b" stroke="#feb749"/><path d="M0 -8V-3" stroke="#603119" stroke-width="1.5"/><path d="M-11 -7A13 13 0 0 1 2 -13" stroke="#fff1ba" fill="none" stroke-width="1.6"/></g>
+   <g id="gp-inlay">
+    <path d="M-13 6 -16 -6H16L13 6Z" fill="#f2e3bf"/>
+    <path d="M-13 6 -7-6H-2L-10 6M2 6 9-6H14L7 6" fill="#bba887" opacity=".46"/>
+   </g>
+   <g id="gp-electric">
+    <use href="#gp-body" transform="translate(-8 9)" fill="#061e19" opacity=".8"/>
+    <use href="#gp-body" transform="translate(-4 5)" fill="#672b1c" stroke="#421f16" stroke-width="2"/>
+    <use href="#gp-body" stroke="#fff0bc" stroke-width="6" fill="url(#gp-flame)"/>
+    <g clip-path="url(#gp-body-mask)">
+     <path d="M-160 -30H160V315H-160Z" fill="url(#gp-maple)" opacity=".55"/>
+     <path d="M0 5V310" stroke="#682815" opacity=".38"/>
+     <use href="#gp-body" transform="translate(0 6) scale(.96)" fill="none" stroke="#f79944" stroke-width="2" opacity=".75"/>
+     <path d="M-110 39Q-106-4 -46 -10M-140 198Q-142 167 -121 146M57 285Q110 274 132 245" fill="none" stroke="#ffb756" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <path d="M-25 -360L-28 25H28L20 -360Z" fill="#6e301d" transform="translate(-2 2)"/>
+    <path d="M-18 -370L-26 20H26L18 -370Z" fill="url(#gp-wood)" stroke="#ffe0a6" stroke-width="3.5"/>
+    <path d="M-22 -209H22M-23 -178H23M-23 -149H23M-23.7 -122H23.7M-24 -97H24M-24 -73H24M-24.5 -51H24.5M-25 -30H25M-25 -11H25M-25 7H25" stroke="#0f1f1b" stroke-width="4" fill="none"/>
+    <path d="M-22 -210H22M-23 -179H23M-23 -150H23M-23.7 -123H23.7M-24 -98H24M-24 -74H24M-24.5 -52H24.5M-25 -31H25M-25 -12H25M-25 6H25" stroke="#e0ca9b" stroke-width="2" fill="none"/>
+    <use href="#gp-inlay" y="-194"/><use href="#gp-inlay" y="-137"/><use href="#gp-inlay" y="-86"/><use href="#gp-inlay" y="-41"/><use href="#gp-inlay" y="-3"/>
+    <path d="M40 23L86 21Q92 20 89 31Q68 84 80 135L45 141L45 102H33V72H44V27Z" fill="#723719" transform="translate(3 5)" opacity=".53"/>
+    <path d="M39 21 85 19Q91 19 88 30Q68 83 79 134L45 140V102H31V70H44V27Z" fill="#ffeac1" stroke="#e5c193" stroke-width="2"/>
+    <use href="#gp-screw" x="81" y="26"/><use href="#gp-screw" x="71" y="126"/>
+    <use href="#gp-pickup" y="45"/><use href="#gp-pickup" y="119"/>
+    <g transform="translate(-73 25)">
+     <circle r="17" fill="#ffe9b2" stroke="#a9572d" stroke-width="2"/><circle r="12" stroke="#986335" stroke-width="2.8" stroke-dasharray="1 2.45" fill="none"/>
+     <circle r="8" fill="#84613c"/><circle r="6.4" fill="url(#gp-chrome)"/><path d="M1 1 6-7" stroke="#543922" stroke-width="5"/><path d="M4 -5 7 -10" stroke="#ffeab8" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(0 158) rotate(-5)">
+     <rect x="-42" y="-4" width="86" height="13" rx="4" fill="#6c3018"/>
+     <rect x="-44" y="-7" width="88" height="13" rx="4" fill="url(#gp-chrome)" stroke="#553928"/>
+     <rect x="-28" y="-5" width="56" height="8" fill="#40372b"/>
+     <use href="#gp-six"/><use href="#gp-screw" x="-37"/><use href="#gp-screw" x="37"/>
+    </g>
+    <g transform="translate(0 191)">
+     <rect x="-44" y="-6" width="91" height="22" rx="8" fill="#6b351c"/>
+     <rect x="-46" y="-9" width="92" height="21" rx="8" fill="url(#gp-chrome)" stroke="#422b1f"/>
+     <rect x="-40" y="-4" width="80" height="11" rx="4" fill="#d9c596"/>
+     <circle cx="-38" r="7" fill="#977b4f"/><circle cx="38" r="7" fill="#977b4f"/>
+     <path d="M-42 -2-34 2M42 -2 34 2" stroke="#302315" stroke-width="2.5"/><use href="#gp-six"/>
+    </g>
+    <path d="M-13 -326 -20 191M-8 -326 -12 191M-2.6 -326 -4 191M2.6 -326 4 191M8 -326 12 191M13 -326 20 191" stroke="#392c23" opacity=".8" stroke-width="2" fill="none" transform="translate(1 0)"/>
+    <path d="M-13 -326 -20 191M-8 -326 -12 191M-2.6 -326 -4 191" stroke="#ffefc0" stroke-width="1.24" fill="none"/>
+    <path d="M2.6 -326 4 191M8 -326 12 191M13 -326 20 191" stroke="#fff7d9" stroke-width=".92" fill="none"/>
+    <use href="#gp-dial" transform="translate(73 165) rotate(34)"/><use href="#gp-dial" transform="translate(115 184) rotate(72)"/>
+    <use href="#gp-dial" transform="translate(54 208) rotate(-20)"/><use href="#gp-dial" transform="translate(96 230) rotate(12)"/>
+   </g>
+   <path id="gp-wave" d="M-106 406C49 372 -11 197 160 204S452 431 590 119" stroke-width="1.2" fill="none"/>
+   <path id="gp-glint" d="M0 -15C1 -3 2 -2 10 0C2 1 1 4 0 15C-1 4 -2 1 -10 0C-2 -2 -1 -3 0 -15" fill="#ffe3a2"/>
+   <pattern id="gp-dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r=".77" fill="#ffefb6"/></pattern>
+   <filter id="gp-noise" x="0%" y="0%" width="100%" height="100%">
+     <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" stitchTiles="stitch" seed="3"/>
+     <feColorMatrix type="saturate" values="0"/>
+   </filter>
+  </defs>
+ </svg>

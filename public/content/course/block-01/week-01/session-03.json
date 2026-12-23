@@ -4,6 +4,7 @@
   "title": "Ver tríadas dentro del mástil",
   "number": 3,
   "estimatedDuration": "30–35 min",
+  "cover": {"accent": "mástil", "description": "Toca D en las tres cuerdas agudas y conviértelo en menor cambiando una sola nota."},
   "objective": "Reconocer 1, 3 o ♭3 y 5 dentro de formas pequeñas de tres notas, y empezar a moverlas y usarlas en una progresión conocida.",
   "introduction": {
     "title": "Tres notas conocidas pueden convertirse en una forma portátil.",
@@ -19,6 +20,9 @@
   "exercises": [
     {
       "id": "recall-triads-by-function",
+      "stand": {
+        "prompt": "Reconstruye A y E en mayor y menor. Di las funciones antes de comprobar."
+      },
       "title": "Recordar sin mirar",
       "approximateDuration": "5 min",
       "explanation": "Haz una recuperación breve de las tríadas. No vuelvas a estudiar la explicación: intenta responder y comprueba después.",
@@ -43,6 +47,10 @@
     },
     {
       "id": "find-small-d-triad",
+      "stand": {
+        "prompt": "Toca G, B y e por separado. Identifica la función de cada nota y toca las tres juntas.",
+        "neck": {"shapes": ["D"]}
+      },
       "title": "Encontrar una tríada pequeña",
       "approximateDuration": "6 min",
       "explanation": "Convierte una forma conocida de D mayor en una estructura de intervalos sobre las tres cuerdas agudas.",
@@ -64,6 +72,10 @@
     },
     {
       "id": "change-third",
+      "stand": {
+        "prompt": "Alterna entre D mayor y D menor en las tres cuerdas agudas.",
+        "neck": {"shapes": ["D", "Dm"], "compare": {"change": "La tercera baja un semitono.", "fixed": "D y A se quedan en su sitio."}, "challenge": "Baja la tercera de D un semitono sin mover la fundamental ni la quinta. Inténtalo antes de revelar el cambio."}
+      },
       "title": "Cambiar solo la tercera",
       "approximateDuration": "5 min",
       "explanation": "Transforma la forma pequeña de D mayor en D menor desplazando únicamente la nota que define su carácter.",
@@ -89,6 +101,10 @@
     },
     {
       "id": "transport-small-triad",
+      "stand": {
+        "prompt": "Compara ambas tríadas y nombra las funciones al transportarlas.",
+        "neck": {"shapes": ["D", "E"], "challenge": "Sube dos trastes la forma 2–3–2. ¿Qué tríada se forma en 4–5–4?"}
+      },
       "title": "Transportar la forma",
       "approximateDuration": "6 min",
       "explanation": "Mueve la estructura completa a otra zona cercana y comprueba que las funciones viajan juntas.",
@@ -114,6 +130,13 @@
     },
     {
       "id": "small-triads-in-progression",
+      "stand": {
+        "prompt": "Mantén un pulso cómodo en las dos vueltas.",
+        "loop": {"chords": ["G", "C", "Em", "D"], "rounds": 2, "bars": 1, "beats": ["Toca el acorde", "Deja sonar", "Sigue contando", "Prepara el cambio"], "passes": [
+          {"label": "Acordes completos", "triads": []},
+          {"label": "Tríadas en Em y D", "triads": [2, 3]}
+        ]}
+      },
       "title": "Usar tríadas pequeñas en la progresión",
       "approximateDuration": "8 min",
       "explanation": "Haz que las formas pequeñas entren en G–C–Em–D sin convertir la progresión en un examen. Empieza sustituyendo solo dos acordes.",

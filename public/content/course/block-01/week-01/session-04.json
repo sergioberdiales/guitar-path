@@ -4,6 +4,7 @@
   "title": "Las tríadas empiezan a convertirse en música",
   "number": 4,
   "estimatedDuration": "28–30 min",
+  "cover": {"accent": "música", "description": "Acompaña Sweet Child O’ Mine con las tríadas de D, C y G."},
   "objective": "Reconocer y tocar tríadas de D, C y G en las tres cuerdas agudas y utilizarlas en el acompañamiento de Sweet Child O' Mine.",
   "introduction": {
     "title": "Tres notas, un acompañamiento real.",
@@ -12,7 +13,7 @@
       { "label": "Mayor · 1–3–5", "value": "0 · 4 · 7 semitonos" },
       { "label": "Menor · 1–♭3–5", "value": "0 · 3 · 7 semitonos" }
     ],
-    "takeaway": "Puedes repartir esta sesión entre varios días. Al retomarla, repasa un cambio y continúa; en el cierre anota la suma aproximada de minutos y dónde te quedaste."
+    "takeaway": "Puedes repartir esta sesión entre varios días. Al retomarla, repasa un cambio y continúa; en el cierre anota los minutos de hoy y dónde te quedaste."
   },
   "resources": [
     {
@@ -30,6 +31,10 @@
   "exercises": [
     {
       "id": "locate-d-c-g-triads",
+      "stand": {
+        "prompt": "Toca las tres notas por separado y después juntas. Señala la fundamental, la tercera y la quinta.",
+        "neck": {"shapes": ["D", "C", "G"]}
+      },
       "title": "Localizar D, C y G",
       "approximateDuration": "5 min",
       "explanation": "Trabaja en afinación estándar E–A–D–G–B–e. Los tres números indican los trastes en las cuerdas G–B–e, de la tercera a la primera; toca solo esas cuerdas.",
@@ -52,6 +57,10 @@
     },
     {
       "id": "pulse-d-c-g-d",
+      "stand": {
+        "prompt": "Toca la tríada solo en el primer pulso. Mantén la cuenta durante dos vueltas.",
+        "loop": {"chords": ["D", "C", "G", "D"], "rounds": 2, "bars": 1, "beats": ["Toca la tríada", "Deja sonar", "Sigue contando", "Prepara el cambio"], "voicing": "triad"}
+      },
       "title": "Cambiar sin perder el pulso",
       "approximateDuration": "8 min",
       "explanation": "Construye un bucle de práctica en 4/4: D–C–G–D, un compás de cuatro pulsos por acorde. Es un patrón reducido para preparar los cambios.",
@@ -71,6 +80,14 @@
     },
     {
       "id": "sweet-child-full-and-triads",
+      "stand": {
+        "prompt": "Mantén cada acorde dos compases.",
+        "loop": {"chords": ["D", "C", "G", "D"], "rounds": 3, "bars": 2, "beats": ["Toca el acorde", "Deja sonar", "Sigue contando", "Prepara el cambio"], "passes": [
+          {"label": "Acordes completos", "triads": []},
+          {"label": "Tríadas", "triads": [0, 1, 2, 3]},
+          {"label": "Combina ambos", "triads": [1, 3]}
+        ]}
+      },
       "title": "Sweet Child O' Mine: dos acompañamientos",
       "approximateDuration": "10 min",
       "explanation": "Usa el recorrido D–C–G–D de la introducción y estrofa como base para tu propio acompañamiento. Las tríadas sustituyen los acordes; no intentan reproducir el riff de Slash.",
@@ -97,6 +114,10 @@
     },
     {
       "id": "d-c-g-from-memory",
+      "stand": {
+        "prompt": "Toca tres vueltas sin consultar posiciones. Al terminar, nombra las fundamentales.",
+        "loop": {"chords": ["D", "C", "G", "D"], "rounds": 3, "bars": 1, "beats": ["Toca el acorde", "Deja sonar", "Sigue contando", "Prepara el cambio"], "voicing": "memory"}
+      },
       "title": "Tres vueltas sin consultar",
       "approximateDuration": "5–7 min",
       "explanation": "Pon a prueba el acompañamiento sin mirar las posiciones en pantalla. Mantén la guitarra a la vista si la necesitas.",
@@ -106,7 +127,7 @@
             "Aparta la referencia y toca D–C–G–D a tu tempo cómodo. Puedes empezar con cuatro pulsos por acorde.",
             "Busca tres vueltas seguidas con notas claras y sin detener el pulso. Si aparece un fallo, practica ese cambio y vuelve a intentarlo.",
             "Después de las vueltas, toca y nombra las fundamentales: D en B/3, C en G/5 y G en e/3.",
-            "Si no llegas hoy al criterio, marca Practicado y retoma este ejercicio otro día."
+            "Si no llegas hoy al criterio, marca Practicado y pulsa «Volver a practicar» para retomarlo otro día."
           ]
         }
       ],
@@ -116,6 +137,6 @@
   "closing": {
     "title": "Por hoy, ¿cómo ha ido?",
     "statusHelp": "«Cómodo» describe tu percepción de esta sesión, no un dominio definitivo. Puedes continuar otro día y actualizar los mismos estados.",
-    "noteQuestion": "¿Qué cambio te frenó y qué combinación de acordes completos y tríadas te gustó? Si practicaste varios días, suma sus minutos."
+    "noteQuestion": "¿Qué cambio te frenó y qué combinación de acordes completos y tríadas te gustó?"
   }
 }

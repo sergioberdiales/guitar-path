@@ -1,10 +1,10 @@
 # Arquitectura
 
-## Primer incremento
+## Aplicación
 
 Sitio estático con Vite, HTML, CSS y JavaScript vanilla. Vite es la única dependencia directa y solo interviene en desarrollo y build. No hay framework, router, fuentes remotas, backend ni base de datos.
 
-`src/main.js` carga el catálogo general del curso y sus sesiones JSON mediante `fetch`, representa el índice general o la sesión seleccionada y conecta los controles. Las rutas usan `import.meta.env.BASE_URL`; `base: '/guitar-path/'` corresponde al subdirectorio del repositorio en GitHub Pages. El texto del JSON y las notas se escapan antes de insertarse en HTML. Los recursos externos solo admiten HTTP/HTTPS y se abren con `noopener noreferrer`.
+`src/main.js` carga el catálogo general del curso y sus sesiones JSON mediante `fetch`, selecciona la vista, administra el historial del navegador y conecta los controles comunes. Las rutas usan `import.meta.env.BASE_URL`; `base: '/guitar-path/'` corresponde al subdirectorio del repositorio en GitHub Pages. El texto del JSON y las notas se escapan antes de insertarse en HTML. Los recursos externos solo admiten HTTP/HTTPS y se abren con `noopener noreferrer`.
 
 ## Contenido
 
@@ -19,7 +19,7 @@ Los archivos permanecen en `public/content/course/block-01/week-01/session-01.js
 | `schemaVersion`, `id` | Versión del formato e identificador estable de la sesión. |
 | `title`, `number` | Título y número correlativo de sesión en todo el curso. `block` y `week` se incorporan desde el catálogo en memoria. |
 | `estimatedDuration`, `objective` | Duración orientativa como texto y objetivo pedagógico. |
-| `introduction` | `title`, `text`, `examples` y `takeaway`. |
+| `cover` | Descripción breve de portada y fragmento destacado del título. |\n| `introduction` | `title`, `text`, `examples` y `takeaway`. |
 | `resources` | Recursos con `id`, `type`, `title`, `author`, `youtubeId` o `url`, `approximateDuration`, `purpose`, `required` y `label` opcional. Una duración desconocida es `null`. |
 | `exercises` | Lista ordenada de ejercicios; se describe debajo. |
 | `closing` | `title`, `statusHelp` y `noteQuestion`. |
@@ -28,7 +28,26 @@ Cada ejercicio contiene `id`, `title`, `approximateDuration`, `explanation`, `st
 
 Los bloques opcionales se omiten. El resto de campos utilizados por la sesión son obligatorios. Un fallo al cargar o representar el contenido muestra una pantalla de reintento sin tocar el progreso. No se incorpora un motor de esquemas ni CMS; los tests validan el contrato básico del contenido actual.
 
-El mismo renderizador sirve las seis sesiones y admite cualquier número de ejercicios: las sesiones 1–3 tienen cinco y las 4–6 tienen cuatro. `src/course.js` resuelve la sesión seleccionada a partir de `?session=<id-estable>` y construye sus enlaces. La URL sin parámetro de sesión abre el índice general; una selección desconocida también muestra el índice, con un aviso. La cabecera enlaza al índice. Cada sesión conserva el índice de ejercicios y ofrece anterior/siguiente con número y título e índice general, al principio y al final. Los límites del curso no generan enlaces inexistentes. Esta navegación usa enlaces estáticos y parámetros de consulta, por lo que no necesita router ni reglas de reescritura en GitHub Pages. Mantener los IDs al corregir contenido permite conservar los estados existentes.
+## Navegación y práctica
+
+La raíz abre **Hoy**. `?view=course`, `?view=review` y `?view=progress` seleccionan las otras pestañas de `src/dashboard.js`. La lectura completa en `src/lesson.js` usa `?session=<id>` con anclas a los ejercicios y al cierre. Una sesión desconocida devuelve el índice con un aviso. `&play=<ejercicio>` abre el atril. Los enlaces funcionan al recargar en GitHub Pages. En la navegación interna se conserva el estado en memoria y se limpia el reproductor antes de cambiar de vista.
+
+Cada ejercicio puede añadir `stand` con su consigna `prompt`. El atril muestra los ejemplos o la referencia breve `reference`, las soluciones cerradas y el criterio de finalización. `sounds` relaciona ejemplos con sus notas MIDI. La guía mantiene accesible el contenido completo. Hay dos variantes interactivas.
+
+- `neck.shapes` enumera tríadas de las cuerdas G–B–e. `challenge` permite intentar el ejercicio antes de ver la forma. `compare` añade una comparación de la tercera de D y Dm. `src/music.js` calcula notas y funciones desde trastes y afinación estándar.
+- `loop` define cuatro acordes, vueltas, compases por acorde y una indicación por pulso en 4/4. `voicing` permite tríadas, terceras o memoria sin pistas. `passes` puede indicar en cada vuelta los índices de acordes que se tocan como tríadas. El sonido y las pistas usan la misma posición y distribución.
+
+`src/audio.js` sintetiza referencias locales con Web Audio tras una acción del usuario. Programa sonido con el reloj de audio y mantiene el pulso visual si falta audio. Al cambiar de ejercicio, ocultar la página o abrir la guía, el reproductor se detiene. Los iconos de Lucide y las fuentes Manrope, Fraunces e IBM Plex Mono se sirven localmente con licencias en `public/` y `public/fonts/`.
+
+## Sonido, pantalla y versión sin conexión
+
+`src/string.js` genera cuerdas pulsadas mediante el algoritmo de Karplus–Strong con retardo fraccionario. Cada altura se calcula una sola vez por contexto de audio. Los cuatro pulsos de entrada preceden al primer ataque. Cuando se activa la repetición, la secuencia completa vuelve al primer compás sin reintroducir la cuenta. Las preferencias de entrada, repetición y pantalla se conservan en el navegador y quedan fuera de la exportación.
+
+`src/application.js` gestiona la instalación y la solicitud de mantener encendida la pantalla mientras el atril esté visible. El navegador puede rechazar o revocar la solicitud. Al ocultar la página se libera, y al volver al atril visible se solicita de nuevo. La pantalla completa se pide a partir de un gesto y se abandona al salir del atril.
+
+`npm run build` ejecuta Vite y después `scripts/build-offline.js`. Este genera `dist/sw.js` a partir de `src/worker.js` con una lista y una versión de los archivos finales que incluye las sesiones JSON. El registro solo se activa en producción. Para probarlo en local se necesita `npm run preview`.
+
+El trabajador limita su alcance a la base del repositorio. Descarga una edición completa con `cache.addAll`. Si falta un archivo, la edición anterior permanece activa. La nueva espera a que se cierren las pestañas de la anterior antes de retirar sus cachés. Las navegaciones a la raíz con parámetros y anclas cargan la misma entrada HTML. Los archivos externos y el progreso personal quedan fuera de la caché.
 
 ## Progreso local
 
@@ -44,19 +63,17 @@ El mismo renderizador sirve las seis sesiones y admite cualquier número de ejer
 
 Todos los ejercicios empiezan en `pending`. Los únicos estados son `pending`, `practiced` y `comfortable`. Se escriben inmediatamente al cambiar un estado o editar el cierre. Los controles del ejercicio y del cierre permanecen sincronizados sin reconstruir la página. La duración admite minutos enteros positivos o `null`; la nota puede quedar vacía.
 
-Se recuperan los estados válidos de los IDs actuales y se ignoran campos obsoletos. JSON corrupto, permisos de almacenamiento o cuota agotada no impiden practicar: se muestra un aviso y los cambios siguen en memoria. No se sobrescribe automáticamente un registro corrupto al cargar; la siguiente edición guarda la sesión actual. Otros datos del navegador no se modifican.
-
-No se guardan aperturas de soluciones, posición de scroll ni historial de sesiones. La única preferencia nueva es `guitar-path:last-session:v1`, que guarda el ID de la última sesión abierta. Es independiente de las claves de progreso y queda fuera de la exportación; un fallo al escribirla no bloquea la práctica. La pantalla se abre siempre con las soluciones cerradas. El enlace inicial puede llevar al primer ejercicio pendiente cuando se recupera progreso.
+Los campos opcionales `review` (identificadores de repaso), `noteAt` (fecha ISO de edición) y `days` (lista de objetos con `date` en formato local AAAA-MM-DD y `minutes`) amplían el mismo registro. `actualDuration` conserva el total, incluida la parte histórica sin fecha. Cada edición de hoy sustituye solo esa fecha. La lectura nunca asigna fechas ficticias a registros antiguos. Un error de lectura conserva el registro original y muestra un aviso. Si falla el guardado, las ediciones se mantienen en memoria durante la visita.
 
 ## Índice y continuación
 
-Bloques y semanas usan `<details>/<summary>` nativos, abiertos inicialmente y operables con teclado. El índice muestra únicamente las sesiones reales, su título, número, duración y estado. El estado se calcula con los ejercicios guardados: **Pendiente** si todos están pendientes; **En curso** si solo algunos están practicados o cómodos; **Practicada** si ninguno está pendiente; **Cómoda** si todos están cómodos. No se deduce finalización de una nota o duración. Un error de lectura muestra «Progreso no disponible», sin escribir ni reparar el registro.
+El índice abre el bloque y la semana activos mediante `details` y `summary`. El estado agregado se calcula solo con los ejercicios. Una sesión está pendiente al empezar, en curso si quedan ejercicios, practicada cuando todos se han trabajado y cómoda cuando todos se marcan así.
 
-La acción de continuación selecciona la última sesión abierta válida; si aún no existe esa preferencia, la primera en curso, después la primera pendiente y finalmente la primera disponible para repasar. Los registros históricos carecen de fecha, por lo que no se intenta adivinar su orden cronológico. El enlace lleva al primer ejercicio pendiente de la sesión o a su cierre. La preferencia se actualiza al entrar en una sesión, no al visitar el índice. La navegación mediante enlaces normales conserva atrás/adelante y los enlaces directos con anclas.
+`guitar-path:last-session:v1` y `guitar-path:practice:v1` recuerdan la sesión y el ejercicio del atril. Consultar el índice o una lectura conserva ese punto. Al valorar se borra el ejercicio activo y se prioriza el siguiente pendiente. Al completar la sesión se buscan sesiones en curso y después pendientes. Los repasos se guardan por separado. Las preferencias de navegación, tema y tempo quedan fuera de la exportación.
 
 ## Exportación del progreso
 
-La acción **Exportar progreso** aparece de forma secundaria en el cierre. `createProgressExport` en `src/progress.js` recibe los metadatos de las sesiones conocidas y lee sus claves de progreso en `localStorage` en el momento de exportar. La interfaz le pasa las seis sesiones cargadas desde el catálogo. No enumera el almacenamiento ni recoge claves ajenas, sesiones desconocidas o preferencias del navegador.
+La acción **Exportar progreso** aparece en Progreso y en el cierre. `createProgressExport` en `src/progress.js` recibe los metadatos de las sesiones conocidas y lee sus claves de progreso en `localStorage` en el momento de exportar. La interfaz le pasa las seis sesiones cargadas desde el catálogo. No enumera el almacenamiento ni recoge claves ajenas, sesiones desconocidas o preferencias del navegador.
 
 El formato de intercambio tiene su propia versión y conserva los IDs estables:
 

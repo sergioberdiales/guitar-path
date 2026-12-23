@@ -4,12 +4,13 @@
   "title": "De la tríada al fraseo",
   "number": 6,
   "estimatedDuration": "30 min",
+  "cover": {"accent": "fraseo", "description": "Convierte las terceras de D, C y G en una melodía. Recupera tu frase cantada."},
   "objective": "Relacionar los acordes con sus terceras como notas melódicas concretas y recuperar la coordinación de guitarra y voz en las dos canciones.",
   "introduction": {
     "title": "El acorde te da una nota a la que llegar.",
     "text": "Una nota objetivo es una nota del acorde que decides destacar o alcanzar. Hoy usarás solamente las terceras de D, C y G: ya están dentro de las tríadas que conoces. Trabaja en afinación estándar E–A–D–G–B–e.",
     "examples": [{ "label": "Tu material melódico", "value": "D → F♯ · C → E · G → B" }],
-    "takeaway": "No necesitas una escala nueva. Puedes repartir la sesión entre varios días y retomar el último cambio difícil; registra la suma aproximada de minutos al cerrar."
+    "takeaway": "No necesitas una escala nueva. Puedes repartir la sesión entre varios días y retomar el último cambio difícil; registra los minutos de hoy al cerrar."
   },
   "resources": [
     {
@@ -38,6 +39,10 @@
   "exercises": [
     {
       "id": "locate-d-c-g-thirds",
+      "stand": {
+        "prompt": "Toca cada tríada y destaca su tercera. Nombra primero la función y luego la nota.",
+        "neck": {"shapes": ["D", "C", "G"]}
+      },
       "title": "Encontrar las terceras",
       "approximateDuration": "5 min",
       "explanation": "Localiza una tercera dentro de cada tríada, tócala por separado y escucha cómo se relaciona con su fundamental.",
@@ -60,6 +65,10 @@
     },
     {
       "id": "sweet-child-target-thirds",
+      "stand": {
+        "prompt": "Completa dos vueltas sin perder el pulso.",
+        "loop": {"chords": ["D", "C", "G", "D"], "rounds": 2, "bars": 1, "beats": ["Toca la tríada", "Deja sonar", "Toca la tercera", "Prepara el cambio"], "voicing": "thirds"}
+      },
       "title": "Acorde en el 1, tercera en el 3",
       "approximateDuration": "10 min",
       "explanation": "Usa D–C–G–D como bucle reducido de Sweet Child O' Mine. Un compás de cuatro tiempos por acorde permite escuchar la tercera como nota objetivo.",
@@ -80,6 +89,10 @@
     },
     {
       "id": "wish-guitar-voice-continuity",
+      "stand": {
+        "prompt": "Canta tu frase sobre C y D con la duración que escuchaste. Continúa el resto con la guitarra sin perder el pulso.",
+        "reference": "C · D · Am · G · D · C · Am · G"
+      },
       "title": "Wish You Were Here: sostener una vuelta",
       "approximateDuration": "10 min",
       "explanation": "Recupera la frase de la sesión 5 dentro de un recorrido más largo de la sección cantada. No necesitas aprender hoy toda la letra ni toda la melodía.",
@@ -107,9 +120,13 @@
     },
     {
       "id": "review-thirds-voice-flow",
+      "stand": {
+        "prompt": "Recupera las terceras, prueba la frase cantada y termina con una vuelta libre. Elige una dificultad para repasar.",
+        "reference": "D → F♯ · C → E · G → B"
+      },
       "title": "Escuchar qué empieza a fluir",
       "approximateDuration": "5 min",
-      "explanation": "Haz una comprobación breve de las tres tareas. El cierre conserva una única nota libre; puedes resumirlas ahí sin crear un registro nuevo.",
+      "explanation": "Haz una comprobación breve de las tres tareas. El cierre conserva una nota de sesión; puedes resumirlas ahí sin crear un registro nuevo.",
       "steps": [
         {
           "instructions": [
@@ -127,6 +144,6 @@
   "closing": {
     "title": "Por hoy, ¿cómo ha ido?",
     "statusHelp": "«Cómodo» describe tu percepción de esta sesión, no un dominio definitivo. Puedes continuar otro día y actualizar los mismos estados.",
-    "noteQuestion": "¿Qué necesita otra práctica: encontrar terceras, coordinar guitarra y voz o mantener la fluidez? Si practicaste varios días, suma sus minutos."
+    "noteQuestion": "¿Qué necesita otra práctica: encontrar terceras, coordinar guitarra y voz o mantener la fluidez?"
   }
 }

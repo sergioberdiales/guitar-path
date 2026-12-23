@@ -4,6 +4,7 @@
   "title": "De la nota al intervalo",
   "number": 2,
   "estimatedDuration": "30–35 min",
+  "cover": {"accent": "intervalo", "description": "Encuentra terceras, quintas y octavas desde A y C. Llévalas a una progresión."},
   "objective": "Empezar a ver el mástil como distancias desde una fundamental: 1, ♭3, 3, 5 y 8, aunque todavía necesites calcular algunas.",
   "introduction": {
     "title": "La nota cambia; la relación permanece.",
@@ -18,6 +19,9 @@
   "exercises": [
     {
       "id": "recall-triads",
+      "stand": {
+        "prompt": "Construye de memoria A, C y E, en mayor y menor. Asigna una función a cada nota."
+      },
       "title": "Calentar construyendo tríadas",
       "approximateDuration": "5 min",
       "explanation": "Recupera 1–3–5 y 1–♭3–5 antes de llevar esas distancias al mástil. Intenta cada acorde antes de abrir la respuesta.",
@@ -44,6 +48,10 @@
     },
     {
       "id": "root-distances-a",
+      "stand": {
+        "prompt": "Toca A antes de cada destino. Nombra la nota, la función y su posición.",
+        "reference": "1 · ♭3 · 3 · 5 · 8"
+      },
       "title": "Una fundamental, varias distancias",
       "approximateDuration": "6 min",
       "explanation": "Usa A como punto de partida cómodo y convierte cinco intervalos en movimientos reales sobre el instrumento.",
@@ -71,6 +79,10 @@
     },
     {
       "id": "move-root-c",
+      "stand": {
+        "prompt": "Repite desde C y alterna una vez con A. Conserva las distancias.",
+        "reference": "1 · ♭3 · 3 · 5 · 8"
+      },
       "title": "Mover la fundamental",
       "approximateDuration": "6 min",
       "explanation": "Cambia el centro a C para comprobar que las funciones se transportan aunque cambien los nombres de las notas.",
@@ -97,6 +109,10 @@
     },
     {
       "id": "interval-before-note",
+      "stand": {
+        "prompt": "Busca la distancia con la mano y nombra la nota después. Empieza en A y repite desde C.",
+        "reference": "3 · ♭3 · 5 · 8"
+      },
       "title": "Encontrar el intervalo antes que la nota",
       "approximateDuration": "5 min",
       "explanation": "Rompe por momentos la cadena «fundamental → calcular la nota → buscarla»: deja que la mano encuentre una distancia y nombra el resultado después.",
@@ -122,6 +138,10 @@
     },
     {
       "id": "play-intervals-in-progression",
+      "stand": {
+        "prompt": "Primera vuelta libre. Después localiza las fundamentales. Al final acentúa una tercera o una quinta.",
+        "loop": {"chords": ["G", "C", "Em", "D"], "rounds": 3, "bars": 1, "beats": ["Toca el acorde", "Deja sonar", "Sigue contando", "Prepara el cambio"]}
+      },
       "title": "Mantener los intervalos dentro de la música",
       "approximateDuration": "8 min",
       "explanation": "Vuelve a G–C–Em–D. Esta vez reconocerás algunas funciones mientras la progresión sigue sonando; no hace falta analizar cada nota.",

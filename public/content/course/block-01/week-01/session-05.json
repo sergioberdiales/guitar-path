@@ -4,12 +4,13 @@
   "title": "Wish You Were Here: guitarra y voz",
   "number": 5,
   "estimatedDuration": "27–30 min",
+  "cover": {"accent": "guitarra y voz", "description": "Elige una frase de la canción y coordina la voz con los cambios de C y D."},
   "objective": "Trabajar el oído, un acompañamiento sencillo y la coordinación entre guitarra y voz con una frase corta de Wish You Were Here.",
   "introduction": {
     "title": "Una frase es suficiente para empezar.",
     "text": "Escucha primero, tararea después y añade la guitarra por etapas. Mantén la afinación estándar E–A–D–G–B–e. El trabajo de hoy se centra en una frase vocal, sin exigir interpretar toda la canción.",
     "examples": [{ "label": "La secuencia de trabajo", "value": "escuchar → tararear → acompañar → cantar" }],
-    "takeaway": "Puedes repartir los ejercicios entre varios días. Al volver, recupera tu frase sin guitarra; registra los minutos acumulados y la dificultad concreta en el cierre."
+    "takeaway": "Puedes repartir los ejercicios entre varios días. Al volver, recupera tu frase sin guitarra; registra los minutos de hoy y la dificultad concreta en el cierre."
   },
   "resources": [
     {
@@ -27,6 +28,10 @@
   "exercises": [
     {
       "id": "wish-active-listening",
+      "stand": {
+        "prompt": "Usa tu grabación habitual. Escucha primero el pulso y después la entrada de la voz. Elige una frase breve sobre C y D.",
+        "reference": "C · D · Am · G"
+      },
       "title": "Escuchar con una tarea",
       "approximateDuration": "5 min",
       "explanation": "Escucha una sección cantada de la grabación de Wish You Were Here que uses habitualmente. El nivel 1 del vídeo complementario trabaja la introducción instrumental, no esta frase vocal.",
@@ -44,6 +49,10 @@
     },
     {
       "id": "wish-simple-accompaniment",
+      "stand": {
+        "prompt": "Ensaya sin voz. Empieza con un rasgueo en el primer pulso de cada compás.",
+        "loop": {"chords": ["C", "D", "Am", "G"], "rounds": 2, "bars": 1, "beats": ["Toca el acorde", "Deja sonar", "Sigue contando", "Prepara el cambio"]}
+      },
       "title": "Un acompañamiento que puedas sostener",
       "approximateDuration": "7 min",
       "explanation": "Aísla los cambios C–D–Am–G. Toca cuatro pulsos por acorde en un bucle de preparación; esta reducción no fija todavía dónde debe caer la frase vocal.",
@@ -62,6 +71,10 @@
     },
     {
       "id": "wish-hum-then-play",
+      "stand": {
+        "prompt": "Tararea la frase sin guitarra. Añade un rasgueo en cada cambio y conserva la duración de tu referencia.",
+        "reference": "C → D"
+      },
       "title": "De escuchar a cantar con guitarra",
       "approximateDuration": "10 min",
       "explanation": "Trabaja la frase elegida, en lugar de añadir de golpe toda la letra y todo el acompañamiento. Cantar la melodía y mantener la guitarra son dos tareas que puedes practicar por separado.",
@@ -89,6 +102,10 @@
     },
     {
       "id": "wish-sing-one-phrase",
+      "stand": {
+        "prompt": "Canta la frase dos veces con el acompañamiento mínimo. Comprueba el pulso y la afinación por separado.",
+        "reference": "C → D"
+      },
       "title": "Una frase completa, dos veces",
       "approximateDuration": "5–8 min",
       "explanation": "Repite el mismo fragmento con el acompañamiento mínimo que permita sostenerlo. Puedes intentarlo a un tempo más lento, conservando la relación entre frase y cambios.",
@@ -99,7 +116,7 @@
             "Haz una pausa para respirar y repítela una segunda vez. No añadas otra frase hasta poder sostener esta.",
             "Evalúa coordinación: ¿mantuviste el pulso y llegaron los cambios en su lugar?",
             "Evalúa afinación aparte: canta de nuevo la frase sin guitarra y compárala con tu referencia.",
-            "Anota qué tarea necesita otra práctica. Si hoy solo sale tarareando, marca Practicado y retoma desde ahí."
+            "Anota qué tarea necesita otra práctica. Si hoy solo sale tarareando, marca Practicado y pulsa «Volver a practicar»."
           ]
         }
       ],
@@ -109,6 +126,6 @@
   "closing": {
     "title": "Por hoy, ¿cómo ha ido?",
     "statusHelp": "«Cómodo» describe tu percepción de esta sesión, no un dominio definitivo. Puedes continuar otro día y actualizar los mismos estados.",
-    "noteQuestion": "¿Qué frase elegiste? ¿Costó más afinar o coordinar la voz con los cambios? Si practicaste varios días, suma sus minutos."
+    "noteQuestion": "¿Qué frase elegiste? ¿Costó más afinar o coordinar la voz con los cambios?"
   }
 }

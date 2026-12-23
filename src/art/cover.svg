@@ -1,0 +1,22 @@
+     <svg class="art" viewBox="0 0 520 360" preserveAspectRatio="xMinYMid slice" aria-hidden="true">
+      <g transform="translate(345 215)">
+       <circle r="214" fill="#215649"/>
+       <g fill="none" stroke="#61a08a" opacity=".36" stroke-width=".9">
+        <circle r="221"/><circle r="228"/><circle r="235"/><circle r="242"/><circle r="249"/><circle r="256"/><circle r="263"/><circle r="270"/>
+       </g>
+       <circle r="186" fill="#2c6858"/>
+       <circle r="164" fill="url(#gp-dots)" opacity=".27"/>
+       <circle r="137" fill="#db7436" opacity=".85"/>
+       <circle r="133" fill="#f79b45" opacity=".65"/>
+      </g>
+      <g stroke="#f4d296" opacity=".58">
+       <use href="#gp-wave" y="-24"/><use href="#gp-wave" y="-13"/><use href="#gp-wave" y="-2"/><use href="#gp-wave" y="9"/><use href="#gp-wave" y="20"/><use href="#gp-wave" y="31"/>
+      </g>
+      <use href="#gp-glint" transform="translate(193 81) scale(1.05)"/>
+      <use href="#gp-glint" transform="translate(216 63) scale(.44)"/>
+      <use href="#gp-glint" transform="translate(453 162) scale(.9)"/>
+      <use href="#gp-glint" transform="translate(426 182) scale(.42)"/>
+      <use href="#gp-glint" transform="translate(94 282) scale(.8)"/>
+      <use href="#gp-electric" transform="translate(330 136) rotate(34) scale(1.1)"/>
+      <rect x="-690" y="-100" width="1400" height="555" filter="url(#gp-noise)" opacity=".105" style="mix-blend-mode:soft-light"/>
+     </svg>
